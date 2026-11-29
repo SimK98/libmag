@@ -62,7 +62,7 @@ int main(void)
 
 `mag_load()`、`mag_load_ex()`、`mag_save()` のファイル名は `fopen()` に渡せる文字列を指定します。Windowsでは通常ANSIコードページ（日本語環境ではCP932）です。Unicodeファイル名にはWindows専用の `mag_load_w()`、`mag_load_ex_w()`、`mag_save_w()` を使用し、UTF-16の `wchar_t` 文字列を直接渡してください。
 
-### 破損画像の済読み込み
+### 破損画像の読み込み
 
 通常の `mag_load` / `mag_load_memory` は破損データを読み込みません。破損を許容して表示する場合、次のように明示的に指定します。
 
@@ -128,3 +128,7 @@ Windowsでは `magview.exe` を起動して File → Open、または `magview.e
 ## ファイル形式の仕様書について
 
 `doc` にあるファイル形式についての仕様書はlibmagで作成されたものではなく、本ライブラリのライセンスの適用対象外です。利用・配布条件は資料内の記載を参照してください。
+
+## コードについて
+
+libmagの実コードはChatGPTが作成し、ChatGPT自身がセキュリティ監査を行っています。このことを気にする場合は使用しないでください。
